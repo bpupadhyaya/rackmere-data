@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29",
+ "asOf": "2026-12-06",
  "note": "Layers marked used are fetched by the update system and shown with their own source, licence, version and last-updated date. cite-only sources are reference links: no data fetched or bundled.",
  "sources": [
   {
@@ -824,11 +824,11 @@
    "url": "https://www.peeringdb.com/",
    "licence": "PeeringDB Acceptable Use Policy (public data, attribution); only derived counts and unnamed points republished",
    "attribution": "Data from PeeringDB (peeringdb.com), used per its Acceptable Use Policy",
-   "version": "2026-11-29",
-   "asOf": "2026-11-29",
+   "version": "2026-12-06",
+   "asOf": "2026-12-06",
    "refreshDays": 30,
    "kind": "geojson",
-   "bytes": 66550,
+   "bytes": 66765,
    "coverage": "Global",
    "notes": "Unnamed points; network counts self-reported by operators."
   },
@@ -840,8 +840,8 @@
    "url": "https://www.peeringdb.com/",
    "licence": "PeeringDB Acceptable Use Policy (public data, attribution); only derived counts and unnamed points republished",
    "attribution": "Data from PeeringDB (peeringdb.com), used per its Acceptable Use Policy",
-   "version": "2026-11-29",
-   "asOf": "2026-11-29",
+   "version": "2026-12-06",
+   "asOf": "2026-12-06",
    "refreshDays": 30,
    "kind": "regionValues",
    "bytes": 9342,

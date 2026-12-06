@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-11-29T11:32:49Z",
- "totalBytes": 533621,
+ "generated": "2026-12-06T11:32:52Z",
+ "totalBytes": 533836,
  "limits": {
   "maxLayerBytes": 1500000,
   "maxTotalBytes": 8000000
@@ -16,7 +16,7 @@
    "bytes": 11209,
    "version": "power-2026-11-22",
    "asOf": "2026-11-22",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "NASA POWER Climatology API (MERRA-2)",
@@ -37,7 +37,7 @@
    "bytes": 6155,
    "version": "1991-2020",
    "asOf": "2020-12-31",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 3650,
    "source": {
     "name": "NOAA NCEI U.S. Climate Normals 1991-2020",
@@ -54,11 +54,11 @@
    "title": "Interconnection facilities with 20+ networks (global)",
    "theme": "connectivity",
    "file": "layers/overlay-interconnection-facilities.json",
-   "sha256": "20aaf750a29490bd91927749fd1c9a006da1755732c9686f0ac57a4ac6b95ab4",
-   "bytes": 66550,
-   "version": "2026-11-29",
-   "asOf": "2026-11-29",
-   "checked": "2026-11-29",
+   "sha256": "7f866da260bc83a8c09755cb92cd11193eff60eac5be5f7df4173d6380ce3e68",
+   "bytes": 66765,
+   "version": "2026-12-06",
+   "asOf": "2026-12-06",
+   "checked": "2026-12-06",
    "refreshDays": 30,
    "source": {
     "name": "PeeringDB (facilities, internet exchanges)",
@@ -75,11 +75,11 @@
    "title": "Network facilities and exchanges near each market",
    "theme": "connectivity",
    "file": "layers/peeringdb-metro.json",
-   "sha256": "d056249e9619f8de0f1e25ac37646f390ac542318c43f6866ac5735af2f55af2",
+   "sha256": "f8b5efd039edc00eb6da9833df9d119cee5f080a83585b3798354dd5943fb288",
    "bytes": 9342,
-   "version": "2026-11-29",
-   "asOf": "2026-11-29",
-   "checked": "2026-11-29",
+   "version": "2026-12-06",
+   "asOf": "2026-12-06",
+   "checked": "2026-12-06",
    "refreshDays": 30,
    "source": {
     "name": "PeeringDB (facilities, internet exchanges)",
@@ -100,7 +100,7 @@
    "bytes": 19837,
    "version": "2026-11-29",
    "asOf": "2026-11-29",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 7,
    "source": {
     "name": "Derived by Rackmere from the layers listed in each region's 'from' map",
@@ -121,7 +121,7 @@
    "bytes": 7055,
    "version": "egrid2023",
    "asOf": "2023-12-31",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "U.S. EPA eGRID2023 (subregion output emission rates)",
@@ -138,11 +138,11 @@
    "title": "National grid carbon intensity and clean share (Ember)",
    "theme": "emissions",
    "file": "layers/ember-carbon.json",
-   "sha256": "bf1fc03f1ad31acaae50fd0b8a4f24cfd35c6d88dc1d724bc1413af92067e24f",
+   "sha256": "3eb9dadc01a6d0486018124eca4cb4d2133e4be5866e8f04724ddfaba61fc69c",
    "bytes": 5219,
    "version": "y2025",
    "asOf": "2025-12-31",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "Ember, Yearly Electricity Data",
@@ -163,7 +163,7 @@
    "bytes": 13655,
    "version": "December 2025",
    "asOf": "2026-11-02",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "FEMA National Risk Index",
@@ -184,7 +184,7 @@
    "bytes": 2772,
    "version": "asce7-22",
    "asOf": "2026-11-22",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "USGS Seismic Design Web Services (ASCE 7-22, 2020 NEHRP-based hazard)",
@@ -205,7 +205,7 @@
    "bytes": 12157,
    "version": "y2025",
    "asOf": "2025-12-31",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "World Bank, Worldwide Governance Indicators",
@@ -226,7 +226,7 @@
    "bytes": 9367,
    "version": "september-2026",
    "asOf": "2026-09-01",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 100,
    "source": {
     "name": "U.S. EIA, Electric Power Monthly Table 5.6.A (Form EIA-861M)",
@@ -247,7 +247,7 @@
    "bytes": 1139,
    "version": "2026-S1",
    "asOf": "2026-10-19",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 190,
    "source": {
     "name": "Eurostat nrg_pc_205 (electricity prices for non-household consumers)",
@@ -268,7 +268,7 @@
    "bytes": 14575,
    "version": "hifld-2026-11-22",
    "asOf": "2026-11-22",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "HIFLD Electric Substations and Transmission Lines",
@@ -289,7 +289,7 @@
    "bytes": 196612,
    "version": "hifld-2026-11-22",
    "asOf": "2026-11-22",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "HIFLD Electric Power Transmission Lines (public-domain US infrastructure data)",
@@ -310,7 +310,7 @@
    "bytes": 149969,
    "version": "hifld-2026-11-22",
    "asOf": "2026-11-22",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "HIFLD Electric Substations (public-domain US infrastructure data)",
@@ -331,7 +331,7 @@
    "bytes": 8008,
    "version": "aqueduct-4.0-2023",
    "asOf": "2023-07-05",
-   "checked": "2026-11-29",
+   "checked": "2026-12-06",
    "refreshDays": 365,
    "source": {
     "name": "WRI Aqueduct 4.0 Water Risk Atlas (baseline annual)",
